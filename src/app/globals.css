@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+/* Brand tokens (light). Dark values override below. */
+:root {
+  --bg: #fdf5f2;
+  --bg2: #f6e7de;
+  --ink: #3b1a37;
+  --mut: #6f5a6c;
+  --plum: #67395f;
+  --lav: #cbc0dd;
+  --card: #ffffff;
+  --line: rgb(103 57 95 / 0.14);
+  --navbg: rgb(253 245 242 / 0.82);
+  --btn: #67395f;
+  --btnink: #ffffff;
+  --band: #67395f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1d0f1c;
+    --bg2: #2a1628;
+    --ink: #f8ecf4;
+    --mut: #c9b4c5;
+    --plum: #b98ab0;
+    --lav: #5b4a78;
+    --card: #33203a;
+    --line: rgb(248 236 244 / 0.16);
+    --navbg: rgb(29 15 28 / 0.82);
+    --btn: #e6c7df;
+    --btnink: #2a1228;
+    --band: #4d2647;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg2: var(--bg2);
+  --color-ink: var(--ink);
+  --color-mut: var(--mut);
+  --color-plum: var(--plum);
+  --color-lav: var(--lav);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-navbg: var(--navbg);
+  --color-btn: var(--btn);
+  --color-btnink: var(--btnink);
+  --color-band: var(--band);
+  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes float {
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 72px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
