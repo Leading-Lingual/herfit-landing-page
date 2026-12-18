@@ -1,7 +1,9 @@
 
+import Image from "next/image";
 import { PillarIcon } from "./icons";
 import SectionHeading from "./SectionHeading";
 import { appFeatures, pillars } from "@/data/content";
+import Her from "../../public/images/image-of-a-woman.jpg"
 
 export default function AppPreview() {
 
@@ -65,21 +67,9 @@ export default function AppPreview() {
             </p>
           </div>
 
-          <div className="relative flex flex-col justify-between overflow-hidden rounded-[26px] bg-[#f4eafa] p-7 md:p-8">
+          <div className="relative flex flex-col justify-between overflow-hidden rounded-[26px] bg-[#f4eafa] max-h-72">
             <div className="relative z-10">
-              <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#946a9c]">
-                Explore your potential
-              </span>
-
-              <h3 className="mt-4 max-w-65 text-2xl font-bold leading-tight tracking-tight text-[#54264f]">
-                Everything you need, in one place.
-              </h3>
-
-             
-                <p className="mt-3 max-w-70 text-sm leading-relaxed text-[#817487]">
-                  Whether you’re studying, building a career or running a business, HerFit adapts to your goals and stage of life.
-
-                </p>
+             <Image alt="img" src={Her} className="w-full h-full"/>
             </div>
 
             <div className="pointer-events-none absolute -bottom-20 -right-12 size-56 rounded-full bg-[#e6c5ef]" />

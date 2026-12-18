@@ -8,7 +8,7 @@ export default function Navbar() {
     <nav className="sticky top-[env(safe-area-inset-top,0px)] z-20 border-b border-line bg-navbg backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-[1120px] items-center justify-between px-6">
         <Link href="#top" aria-label="HerFit home">
-          <Image src="/images/logo.png" alt="HerFit" width={220} height={57}  />
+          <Image src="/images/logo.png" alt="HerFit" width={220} height={57} className="w-40 md:w-[220px]" />
         </Link>
         <div className="hidden gap-7 text-sm font-medium text-mut md:flex">
           {navLinks.map((l) => (
