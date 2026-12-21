@@ -8,9 +8,9 @@ export default function AppPreview() {
         <div>
           <SectionHeading
             isDark
-            eyebrow="Why Herfit"
-            title="A home that knows how you’re feeling today."
-            subtitle="Your personalised HerFit space brings tools, support and resources for your health, safety, career and financial goals together."
+            eyebrow="Why HerFit"
+            title="One place for her health, safety, and growth."
+            subtitle="HerFit brings women’s wellbeing, personal safety, career opportunities, and financial growth together in a single app. Designed for women at different stages of life, it makes practical tools and guidance easier to find, helping you focus on what matters now and take your next step with confidence."
           />
 
           <ul className="mt-7 grid gap-4">
@@ -31,10 +31,9 @@ export default function AppPreview() {
 
         <div className="grid grid-cols-2 gap-3.5">
           <div className="col-span-2 rounded-[18px] bg-band p-4.5 text-white">
-            <b className="block text-[15px]">Your personalised HerFit space</b>
+            <b className="block text-[15px]">Support that moves with you</b>
             <span className="text-[13px] text-white/80">
-              Tools, support and resources for your health, safety, career and
-              financial goals.
+              From understanding your wellbeing to finding opportunities, HerFit keeps useful resources for your changing goals together.
             </span>
           </div>
 
