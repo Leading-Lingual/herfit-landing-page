@@ -27,10 +27,6 @@ export default function AboutHero() {
             priority
             className="aspect-[4/4.4] w-full object-cover object-center"
           />
-          <div className="absolute inset-x-4 bottom-4 rounded-2xl border border-white/40 bg-white/90 p-4 backdrop-blur-sm sm:inset-x-5 sm:bottom-5 sm:p-5">
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-plum">Made for your whole journey</p>
-            <p className="mt-1 text-sm leading-relaxed text-ink">One calm space for the goals, questions, and next steps that make up your life.</p>
-          </div>
         </div>
       </div>
     </section>
