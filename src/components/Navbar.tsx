@@ -12,7 +12,7 @@ export default function Navbar() {
         </Link>
         <div className="hidden gap-7 text-sm font-medium text-bg md:flex">
           {navLinks.map((l) => (
-            <a key={l.href} href={l.href} className="hover:text-ink">
+            <a key={l.href} href={l.href} className="hover:text-[#96739c]">
               {l.label}
             </a>
           ))}
