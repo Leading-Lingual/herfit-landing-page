@@ -10,7 +10,7 @@ export default function FinalCta() {
           <h2 className="relative mb-3.5 text-[clamp(28px,3.6vw,40px)] font-extrabold leading-[1.15] tracking-tight">Your next step starts here.</h2>
           <p className="relative mx-auto mb-7 max-w-120 text-white/80">Build a healthier, safer and more independent future, at your own pace.</p>
           <div className="relative">
-            <Button href="#top" variant="light">Get started →</Button>
+            <Button href="https://forms.gle/LWJWMqGoeDQ9dPP86" variant="light">Get in touch</Button>
           </div>
         </div>
       </div>

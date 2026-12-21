@@ -3,7 +3,7 @@ import Link from "next/link";
 type Props = {
   href: string;
   children: React.ReactNode;
-  variant?: "solid" | "ghost" | "light";
+  variant?: "solid" | "ghost" | "light"|"primary";
   size?: "md" | "sm";
 };
 
@@ -11,6 +11,7 @@ const variants = {
   solid: "bg-btn text-btnink hover:shadow-[0_10px_24px_rgb(103_57_95/0.28)]",
   ghost: "border-[1.5px] border-line text-ink",
   light: "bg-white text-[#4d2647]",
+  primary: "bg-bg text-white"
 };
 
 export default function Button({ href, children, variant = "solid", size = "md" }: Props) {

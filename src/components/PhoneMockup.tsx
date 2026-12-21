@@ -11,9 +11,9 @@ function Chip({ icon, label, className }: { icon: string; label: string; classNa
 
 export default function PhoneMockup() {
   return (
-    <div className="relative order-2 flex justify-center py-6 md:order-none">
-      <div aria-hidden className="absolute left-1/2 top-1/2 size-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,var(--lav),transparent_68%)] opacity-80" />
-      <div className="relative w-[290px] overflow-hidden rounded-[44px] border-[9px] border-[#1c1420] bg-[#fdf5f2] shadow-[0_40px_70px_-20px_rgb(59_26_55/0.45)]">
+    <div className="relative order-2 flex justify-center md:order-none">
+      <div aria-hidden className="absolute left-1/2 top-1/2 size-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full  opacity-80" />
+      <div className="relative w-[290px] overflow-hidden rounded-[44px] border-[7px] border-bg/80 bg-[#fdf5f2] shadow-[0_40px_70px_-20px_rgb(59_26_55/0.45)]">
         <Image
           src="/images/dashboard.jpg"
           alt="HerFit home dashboard showing cycle tracking, fitness, nutrition and career"
