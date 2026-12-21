@@ -13,7 +13,9 @@ export default function AboutPage() {
       <AboutAudience />
       <AboutFeatures />
       <AboutHowItWorks />
-      <FinalCta />
+      <section className="pt-8 md:pt-16">
+        <FinalCta />
+      </section>
     </main>
   );
 }
