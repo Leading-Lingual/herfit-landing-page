@@ -1,7 +1,7 @@
 export type PillarId = "health" | "safety" | "career" | "finance";
 
 export const navLinks = [
-  { href: "/#about", label: "Why HerFit" },
+  { href: "/#why", label: "Why HerFit" },
   { href: "/about", label: "About" },
   { href: "/#story", label: "How it works" },
 ] as const;
